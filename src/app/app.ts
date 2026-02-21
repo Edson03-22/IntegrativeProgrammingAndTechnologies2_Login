@@ -15,7 +15,6 @@ export class App {
   password = '';
   message = '';
 
-  // ✔ Password must have UPPERCASE + lowercase + number
   validatePassword(pass: string): boolean {
     const upper = /[A-Z]/;
     const lower = /[a-z]/;
@@ -24,7 +23,6 @@ export class App {
     return upper.test(pass) && lower.test(pass) && number.test(pass);
   }
 
-  // ✔ Login Function
   login() {
     if (this.username.trim() === '') {
       this.message = 'Please enter your username.';
@@ -36,8 +34,7 @@ export class App {
       return;
     }
 
-    // ✔ Success Message
-    this.message = `Welcome, ${this.username}!`;
+    this.message = `Welcome to Barangay Information & Services System, ${this.username}!`;
   }
 
 }
